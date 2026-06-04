@@ -124,7 +124,8 @@ git clone https://github.com/YOUR_USERNAME/DataNexus_BD.git
 
 ---
 
-## Submission
+![DataNexus Architecture](./WorkFlow_Arch..png)
 
-- 📋 **Form**: [Submit here](https://forms.gle/CoEcEAaC2BUws1t88)
-- ⏰ **Deadline**: June 4, 2026 — 10:00 PM
+
+
+
